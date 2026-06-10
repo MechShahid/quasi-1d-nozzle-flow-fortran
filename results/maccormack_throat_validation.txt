@@ -1,0 +1,7 @@
+MacCormack throat validation at x = 1.5
+x: 1.500000
+area: 1.000000
+rho: 0.638691
+velocity: 0.914008
+temperature: 0.836461
+pressure: 0.534240
